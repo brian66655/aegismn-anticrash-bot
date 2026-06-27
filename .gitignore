@@ -1,0 +1,29 @@
+# 敏感資料（嚴禁上傳！）
+.env
+config.py.token
+*.pem
+*.key
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系統
+.DS_Store
+Thumbs.db
+
+# 雲端同步
+*.icloud
